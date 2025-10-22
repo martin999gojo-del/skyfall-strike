@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Skyfall Strike</title>
+<style>
+  body { margin:0; background:#111; color:#fff; font-family:sans-serif; }
+  h1 { text-align:center; padding:20px; color:#ffcc00; }
+</style>
+</head>
+<body>
+<h1>Skyfall Strike</h1>
+<p style="text-align:center; color:#aaa;">Open your browser console to use cheats!</p>
+<script src="skyfall-strike.js"></script>
+</body>
+</html>
+// ==============================
+// Skyfall Strike FPS Prototype
+// Author: Martin Padilla Carvajal & ChatGPT
+// All-in-one cheat system + demo players
+// ==============================
+
+// Paste your full JavaScript code here exactly as you have it
+// (weapons, cheat codes, aimbot, M134, Skyfall Strike, HUD, etc.)
+# Skyfall Strike
+
+Author: Martin Padilla Carvajal & ChatGPT
+
+## How to Play
+- Open the website in your browser.
+- Open the browser console (F12 or Ctrl+Shift+I).
+- Use cheat codes:
+  - 6776 → M134 one-shot
+  - 1337 → Aimbot
+  - 9090 → Get M134
+  - 1 → Infinite ammo for M134
+  - 4242 → Skyfall Strike
+
+## Notes
+- Game modes: PvP, PvCPU, Friendly
+- HUD shows cheat states and M134 ammo
+- Floating statue credits the creators
